@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yaswanthsadunupalli-cmdk.github.io/yash-os-devhub/sitemap.xml
